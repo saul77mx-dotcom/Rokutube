@@ -3,6 +3,8 @@
 
 <component name="HomeScene" extends="Scene">
 
+    <script type="text/brightscript" uri="pkg:/source/HomeScene.brs" />
+
     <children>
 
         <Rectangle

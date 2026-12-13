@@ -1,0 +1,16 @@
+
+sub init()
+    m.fondo = m.top.findNode("titulo")
+    m.top.setFocus(true)
+end sub
+
+function onKeyEvent(key as String, press as Boolean) as Boolean
+    if press
+        if key = "OK"
+            print "RokuTube: botón OK presionado"
+            return true
+        end if
+    end if
+
+    return false
+end function

@@ -1,31 +1,26 @@
 
 sub init()
-    m.foco = 0
+
     m.top.setFocus(true)
+
+    searchView = m.top.findNode("searchView")
+
+    if searchView <> invalid then
+        buscador = searchView.findNode("buscador")
+
+        if buscador <> invalid then
+            buscador.setFocus(true)
+        end if
+    end if
+
 end sub
+
 
 function onKeyEvent(key as String, press as Boolean) as Boolean
 
-    if not press
-        return false
-    end if
-
-    if key = "OK"
-        print "RokuTube: Seleccionado"
-        return true
-    end if
-
-    if key = "Back"
-        print "RokuTube: Regresar"
-        return true
-    end if
-
-    if key = "Up" or key = "Down" or key = "Left" or key = "Right"
-        print "RokuTube: Navegacion"
-        return true
-    end if
-
+    'Dejar que Roku gestione la navegacion
     return false
 
 end function
+
 
